@@ -1,0 +1,13 @@
+{
+  "name": "ytranscript",
+  "version": "1.0.0",
+  "description": "Web app to fetch and copy complete YouTube video transcripts",
+  "type": "module",
+  "scripts": {
+    "start": "node server.mjs",
+    "test": "node --test test/*.test.mjs"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
