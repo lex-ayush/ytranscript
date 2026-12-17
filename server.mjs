@@ -111,10 +111,12 @@ export function createAppServer({ transcriptFetcher = fetchYouTubeTranscript } =
   });
 }
 
+const defaultServer = createAppServer();
+export default defaultServer;
+
 if (process.argv[1] && path.resolve(process.argv[1]) === __filename) {
   const port = Number.parseInt(process.env.PORT || '3000', 10);
-  const server = createAppServer();
-  server.listen(port, '127.0.0.1', () => {
+  defaultServer.listen(port, '127.0.0.1', () => {
     console.log(`YTranscript running at http://127.0.0.1:${port}`);
   });
 }
